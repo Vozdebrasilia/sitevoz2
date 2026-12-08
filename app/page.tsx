@@ -15,59 +15,6 @@ import SponsorBanner from '@/components/common/SponsorBanner';
 import TopStoryBanner from '@/components/common/TopStoryBanner';
 import TerracapBanner from '@/components/common/TerracapBanner';
 
-const edicaoBrasilia08 = [
-  {
-    "slug": "poder-justica-cidadania",
-    "category": "Poder, Justiça e Cidadania",
-    "title": "GDF envia à Câmara Legislativa proposta sobre o controle do BRB",
-    "date": "08/12",
-    "source": "UOL, com confirmação da assessoria do GDF",
-    "lead": "O Governo do Distrito Federal encaminhou à Câmara Legislativa uma proposta que autoriza a transferência do controle do Banco de Brasília. Segundo o UOL, a redação prioriza a transferência a um ente público federal e admite negociar uma venda.",
-    "context": "O protocolo abre uma etapa legislativa. A análise dos distritais e as condições de uma eventual transação são os próximos pontos a acompanhar.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Brasilia_DF_Brasil_-_C%C3%A2mara_legislativa_-_panoramio.jpg"
-  },
-  {
-    "slug": "saude-beleza",
-    "category": "Saúde e Bem-Estar",
-    "title": "Celina Leão apresenta ao MPDFT propostas para reorganizar a saúde do DF",
-    "date": "08/12 · reunião em 07/12",
-    "source": "Portal do Callado",
-    "lead": "A governadora Celina Leão apresentou a representantes do Ministério Público do DF e Territórios as linhas de uma reorganização da rede pública de saúde. A reunião ocorreu no Palácio do Buriti, na segunda-feira.",
-    "context": "Entre os pontos divulgados estão a redução de entraves administrativos, o monitoramento da rede e a elaboração de um diagnóstico. Os prazos, as metas e os efeitos sobre o atendimento serão centrais para avaliar a proposta.",
-    "image": "https://www.voznewsbrasil.com.br/assets/verticais-2026-10-v2/saude.jpg"
-  },
-  {
-    "slug": "agenda-brasilia",
-    "category": "Brasília",
-    "title": "Brasília recebe seminário federal de participação social nos dias 8 e 9",
-    "date": "07/12 · evento em 08 e 09/12",
-    "source": "Secretaria-Geral da Presidência da República",
-    "lead": "A Secretaria-Geral da Presidência realiza nesta terça e quarta o seminário Governo do Povo, no Centro Internacional de Convenções do Brasil, em Brasília.",
-    "context": "A programação reúne gestores e representantes da sociedade civil para discutir mecanismos de participação social e encaminhar propostas ao governo federal.",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Brasilia_DF_Brasil_-_C%C3%A2mara_legislativa_-_panoramio.jpg"
-  },
-  {
-    "slug": "economia-negocios-consumo",
-    "category": "Economia, Negócios e Consumo",
-    "title": "Mutirão do Procon-DF para dívidas com o BRB vai até sexta-feira",
-    "date": "27/11 · serviço até 11/12",
-    "source": "Agência Brasília",
-    "lead": "O Procon-DF mantém até 11 de dezembro o mutirão de renegociação de dívidas ligado ao BRB. O atendimento presencial atende clientes do BRBCard e do banco, e a Financeira BRB dispõe de canal pelo WhatsApp.",
-    "context": "Antes de fechar acordo, o consumidor pode comparar o desconto à vista com o custo total do parcelamento e confirmar por escrito as condições oferecidas.",
-    "image": "https://www.voznewsbrasil.com.br/assets/verticais-2026-10/economia.jpg"
-  },
-  {
-    "slug": "estilo-esporte-experiencias",
-    "category": "Estilo, Esporte e Experiências",
-    "title": "Zanara é apresentada como mascote da Copa do Mundo Feminina de 2027",
-    "date": "07/12 · apresentação em 06/12",
-    "source": "Ministério do Esporte",
-    "lead": "Zanara, arara inspirada na biodiversidade brasileira, foi apresentada como mascote da Copa do Mundo Feminina da FIFA de 2027. Marta participou da apresentação, realizada na CCXP, em São Paulo.",
-    "context": "A escolha associa o torneio à fauna brasileira e oferece um símbolo para as ações de divulgação da competição que será sediada no país.",
-    "image": "https://www.voznewsbrasil.com.br/assets/verticais-2026-10-v2/estilo.jpg"
-  }
-];
-
 export const revalidate = 61;
 
 export default async function Home() {
@@ -130,29 +77,6 @@ export default async function Home() {
     <div className="min-h-screen bg-gray-50">
       <Header />
       <main className="pt-0">
-        <section aria-labelledby="edicao-08-12" className="bg-slate-50 py-6 text-slate-900">
-          <div className="mx-auto max-w-[1400px] px-4">
-            <h2 id="edicao-08-12" className="mb-4 text-2xl font-bold">Brasília | Edição de 8 de dezembro de 2026</h2>
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {edicaoBrasilia08.map((story) => (
-                <article key={story.slug} className="overflow-hidden rounded-xl border border-slate-200 bg-white">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={story.image} alt={`Imagem ilustrativa de ${story.category}`} className="h-36 w-full object-cover" loading="lazy" />
-                  <div className="p-4">
-                    <p className="mb-1 text-xs font-semibold text-blue-800">{story.category} · {story.date}</p>
-                    <h3 className="mb-2 text-lg font-bold leading-tight">{story.title}</h3>
-                    <p className="mb-2 text-sm leading-relaxed">{story.lead}</p>
-                    <details className="text-sm">
-                      <summary className="cursor-pointer font-semibold text-blue-800">Leia mais</summary>
-                      <p className="mt-2">{story.context}</p>
-                      <p className="mt-2 text-xs text-slate-600">Apuração: {story.source}. Imagem ilustrativa.</p>
-                    </details>
-                  </div>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
         <section aria-label="Edição atualizada de 23 de novembro de 2026" className="mx-auto max-w-[1400px] px-4 pt-5 pb-4">
           <div className="rounded-2xl border-2 border-amber-400 bg-gradient-to-r from-slate-950 to-blue-950 px-6 py-6 text-white shadow-xl">
             <span className="text-sm font-black tracking-wider text-amber-300">TV VOZ DE BRASÍLIA · SEGUNDA-FEIRA · 23/11/2026</span>
