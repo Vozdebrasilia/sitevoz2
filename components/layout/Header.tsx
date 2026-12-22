@@ -112,7 +112,19 @@ export default function Header() {
           </div>
         )}
       </header>
-      <section aria-label="Anuário Brasileiro — edição histórica" id="anuario25-edicao-historica" className="mx-auto my-4 max-w-[1240px] rounded-xl border border-amber-400 bg-[#0a3425] text-white shadow-sm"><a href="https://anuario-brasileiro-25-anos-2027.bonny-orbit-3000.chatgpt.site" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 p-3 sm:gap-6 sm:p-4"><img src="https://anuario-brasileiro-25-anos-2027.bonny-orbit-3000.chatgpt.site/livro-25-anos.jpg" alt="Anuário Brasileiro 25 anos — edição histórica com fotografia de Lula" className="h-32 w-28 shrink-0 rounded-md object-contain sm:h-52 sm:w-44" /><div><p className="text-xs font-bold uppercase tracking-wide text-amber-300">Edição histórica • última edição impressa</p><h2 className="mt-2 text-xl font-black leading-tight sm:text-3xl">25 anos: um quarto de século contando a história do Brasil</h2><p className="mt-2 text-sm text-green-100">206 páginas para folhear: entrevistas, ministérios, diplomacia e o Brasil de amanhã.</p><span className="mt-3 inline-block rounded-lg bg-amber-300 px-4 py-2 text-sm font-bold text-green-950">Folhear o Anuário</span></div></a></section>
+      <section aria-label="Matéria principal: Anuário Brasileiro — edição histórica" id="anuario25-edicao-historica" className="relative mx-3 my-4 max-w-[1240px] overflow-hidden rounded-2xl border-2 border-amber-300 bg-gradient-to-br from-[#051d15] via-[#103b2c] to-[#071f17] text-white shadow-[0_0_22px_rgba(245,203,88,0.25)] md:mx-auto">
+        <Link href="/anuario-brasileiro" className="grid items-center gap-4 p-4 sm:grid-cols-[240px_1fr] sm:gap-8 sm:p-7">
+          <img src="https://anuario-brasileiro-25-anos-2027.bonny-orbit-3000.chatgpt.site/livro-25-anos.jpg" alt="Capa original do Anuário Brasileiro 25 anos, em livro com lombada dourada — fotografia de Lula por Ricardo Stuckert" className="mx-auto h-44 w-auto max-w-full rounded-lg object-contain sm:h-64 md:h-72" />
+          <div className="text-center sm:text-left">
+            <p className="text-sm font-extrabold tracking-[.17em] text-amber-200">ESPECIAL DE LANÇAMENTO</p>
+            <p className="mt-3 text-4xl font-black tracking-wider text-amber-300 motion-safe:animate-pulse sm:text-5xl" style={{ textShadow: '0 0 7px #ffda66, 0 0 20px #ffa83f, 0 0 35px #a56e1a' }}>VEM AÍ!</p>
+            <h2 className="mt-3 text-2xl font-black leading-tight sm:text-4xl">Anuário Brasileiro: 25ª edição histórica</h2>
+            <p className="mt-2 text-lg font-bold text-amber-100 sm:text-2xl">A última edição impressa. Um quarto de século de história.</p>
+            <p className="mt-3 text-sm leading-relaxed text-green-50 sm:text-base">372 páginas • 40 anos de jornalismo • Entrevistas, ministérios, diplomacia, cultura e muito mais.</p>
+            <span className="mt-4 inline-flex rounded-lg bg-amber-300 px-5 py-3 text-base font-black text-green-950 shadow-md">FOLHEIE AGORA ›</span>
+          </div>
+        </Link>
+      </section>
 
       <section className="bg-white border-b border-amber-300"><div className="max-w-[1400px] mx-auto px-4 py-5 flex flex-wrap justify-center items-center gap-8 md:gap-16"><a href="https://www.voznewsbrasil.com.br/" target="_blank" rel="noopener noreferrer"><img src="https://www.voznewsbrasil.com.br/logo-voznews-oficial.png" alt="Voz News Brasil" className="max-w-[230px] max-h-[75px] object-contain"/></a><a href="https://www.xelvya.com/" target="_blank" rel="noopener noreferrer" className="text-3xl font-bold text-blue-950">XELVYA AI</a></div></section>
     </>
