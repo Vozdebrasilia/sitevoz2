@@ -120,7 +120,7 @@ export default function Header() {
             <p className="mt-3 text-4xl font-black tracking-wider text-amber-300 motion-safe:animate-pulse sm:text-5xl" style={{ textShadow: '0 0 7px #ffda66, 0 0 20px #ffa83f, 0 0 35px #a56e1a' }}>VEM AÍ!</p>
             <h2 className="mt-3 text-2xl font-black leading-tight sm:text-4xl">Anuário Brasileiro: 25ª edição histórica</h2>
             <p className="mt-2 text-lg font-bold text-amber-100 sm:text-2xl">A última edição impressa. Um quarto de século de história.</p>
-            <p className="mt-3 text-sm leading-relaxed text-green-50 sm:text-base">372 páginas • 40 anos de jornalismo • Entrevistas, ministérios, diplomacia, cultura e muito mais.</p>
+            <p className="mt-3 text-sm leading-relaxed text-green-50 sm:text-base">372 de 1.000 páginas diagramadas • 40 anos de jornalismo • Entrevistas, ministérios, diplomacia, cultura e muito mais.</p>
             <span className="mt-4 inline-flex rounded-lg bg-amber-300 px-5 py-3 text-base font-black text-green-950 shadow-md">FOLHEIE AGORA ›</span>
           </div>
         </Link>
